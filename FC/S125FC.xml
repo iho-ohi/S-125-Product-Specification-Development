@@ -1624,7 +1624,7 @@
         <S100FC:attribute ref="minimumDisplayScale"/>
       </S100FC:attributeBinding>
       <S100FC:featureUseType>meta</S100FC:featureUseType>
-      <S100FC:permittedPrimitives>point</S100FC:permittedPrimitives>
+      <S100FC:permittedPrimitives>surface</S100FC:permittedPrimitives>
     </S100FC:S100_FC_FeatureType>    
     <S100FC:S100_FC_FeatureType isAbstract="false">
       <S100FC:name>Aton Status Indication</S100FC:name>
