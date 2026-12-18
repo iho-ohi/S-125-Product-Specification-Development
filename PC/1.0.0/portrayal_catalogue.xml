@@ -254,11 +254,11 @@
 		</ruleFile>
 		<ruleFile id="2">
 			<description>
-				<name>AtoNStatusIndication</name>
-				<description>AtoNStatusIndication</description>
+				<name>AtonStatusIndication</name>
+				<description>AtonStatusIndication</description>
 				<language>eng</language>
 			</description>
-			<fileName>AtoNStatusIndication.lua</fileName>
+			<fileName>AtonStatusIndication.lua</fileName>
 			<fileType>Rule</fileType>
 			<fileFormat>LUA</fileFormat>
 			<ruleType>SubTemplate</ruleType>
