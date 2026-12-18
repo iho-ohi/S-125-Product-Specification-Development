@@ -1600,6 +1600,33 @@
   </S100FC:S100_FC_InformationTypes>
   <S100FC:S100_FC_FeatureTypes>
     <S100FC:S100_FC_FeatureType isAbstract="false">
+      <S100FC:name>Data Coverage</S100FC:name>
+      <S100FC:definition>A geographical area that describes the coverage and extent of spatial objects.</S100FC:definition>
+      <S100FC:code>DataCoverage</S100FC:code>
+      <S100FC:alias>M_COVR</S100FC:alias>
+      <S100FC:alias>M_CSCL</S100FC:alias>
+      <S100FC:definitionReference>
+        <S100FC:sourceIdentifier>661</S100FC:sourceIdentifier>
+        <S100FC:definitionSource ref="IHOREG"/>
+      </S100FC:definitionReference>
+      <S100FC:attributeBinding sequential="false">
+        <S100FC:multiplicity>
+          <S100Base:lower>1</S100Base:lower>
+          <S100Base:upper infinite="false">1</S100Base:upper>
+        </S100FC:multiplicity>
+        <S100FC:attribute ref="maximumDisplayScale"/>
+      </S100FC:attributeBinding>
+      <S100FC:attributeBinding sequential="false">
+        <S100FC:multiplicity>
+          <S100Base:lower>1</S100Base:lower>
+          <S100Base:upper infinite="false">1</S100Base:upper>
+        </S100FC:multiplicity>
+        <S100FC:attribute ref="minimumDisplayScale"/>
+      </S100FC:attributeBinding>
+      <S100FC:featureUseType>meta</S100FC:featureUseType>
+      <S100FC:permittedPrimitives>point</S100FC:permittedPrimitives>
+    </S100FC:S100_FC_FeatureType>    
+    <S100FC:S100_FC_FeatureType isAbstract="false">
       <S100FC:name>Aton Status Indication</S100FC:name>
       <S100FC:definition>A  generic feature used to position and portray Aton Status Information.</S100FC:definition>
       <S100FC:code>AtonStatusIndication</S100FC:code>
