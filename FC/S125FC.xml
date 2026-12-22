@@ -1064,13 +1064,6 @@
           <S100Base:lower>0</S100Base:lower>
           <S100Base:upper xsi:nil="true" infinite="true" />
         </S100FC:multiplicity>
-        <S100FC:attribute ref="atoNNumber"/>
-      </S100FC:subAttributeBinding>
-      <S100FC:subAttributeBinding sequential="false">
-        <S100FC:multiplicity>
-          <S100Base:lower>0</S100Base:lower>
-          <S100Base:upper xsi:nil="true" infinite="true" />
-        </S100FC:multiplicity>
         <S100FC:attribute ref="interoperabilityIdentifier"/>
       </S100FC:subAttributeBinding>
     </S100FC:S100_FC_ComplexAttribute>
